@@ -16,5 +16,5 @@ struct ListNode* reverseList(struct ListNode* head) {
         prev = curr;
         curr = next;
     }
-    head->next = prev;
+    return prev;
 }
